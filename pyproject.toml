@@ -17,7 +17,7 @@ classifiers = [
     "Development Status :: 1 - Planning",
 ]
 dependencies = [
-    "torch>=2.0.0",
+    "torch>=2.12.0",
     "datasets>=4.0.0",
     "plotly>=5.0.0",
 ]
